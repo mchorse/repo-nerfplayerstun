@@ -1,0 +1,9 @@
+{
+    "name": "NerfPlayerStun",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/mchorse/repo-nerfplayerstun",
+    "description": "Lets you nerf player stun duration",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+    ]
+}
